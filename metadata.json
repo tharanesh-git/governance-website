@@ -1,0 +1,7 @@
+{
+  "name": "TN Transparency Portal",
+  "description": "A comprehensive real-time view of the Tamil Nadu State Budget and public spending transparency.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
